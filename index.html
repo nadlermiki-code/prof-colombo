@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1f7a">
+<script>document.documentElement.classList.add("js")</script>
+<title>Andrologo a Bologna | Prof. Fulvio Colombo</title>
+<meta name="description" content="Il Prof. Fulvio Colombo, urologo e andrologo a Bologna, Direttore dell'Andrologia del Policlinico S.Orsola: disfunzione erettile, protesi peniene, malattia di La Peyronie. Prenota una visita.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&family=Outfit:wght@340;460;580&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Fulvio Colombo",
+  "medicalSpecialty": ["Urology", "Andrology"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Viale XII Giugno 20",
+    "postalCode": "40124",
+    "addressLocality": "Bologna",
+    "addressCountry": "IT"
+  },
+  "telephone": "+39051442094",
+  "url": "https://andrologiabologna.it/dr-fulvio-colombo/"
+}
+</script>
+<style>
+  :root {
+    --bg: #00c43a;
+    --gloss: radial-gradient(1000px 420px at 22% 40%, rgba(255,255,255,.18), transparent 65%), radial-gradient(800px 320px at 85% 60%, rgba(255,255,255,.09), transparent 62%), linear-gradient(112deg, transparent 36%, rgba(255,255,255,.13) 47%, rgba(255,255,255,.04) 52%, rgba(255,255,255,0) 60%);
+    --bg-2: #ffffff;
+    --ink: #0b2140;
+    --muted: #24405f;
+    --cyan: #3fb4e6;
+    --accent: #145f9e;
+    --cyan-2: #2a7fd0;
+    --violet: #0f3f7a;
+    --glass: rgba(255, 255, 255, .65);
+    --glass-2: rgba(255, 255, 255, .85);
+    --line: rgba(15, 45, 80, .12);
+    --line-2: rgba(63, 180, 230, .45);
+    --glow: 0 0 0 1px rgba(63, 180, 230, .25), 0 10px 40px -10px rgba(63, 180, 230, .35);
+    --grad: linear-gradient(110deg, var(--cyan) 0%, var(--cyan-2) 45%, var(--violet) 100%);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--bg);
+    font-family: Outfit, "Segoe UI", sans-serif;
+    font-weight: 340;
+    line-height: 1.65;
+    font-size: 17px;
+    overflow-x: hidden;
+  }
+  /* background grid + aurora */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(800px 500px at 85% -5%, rgba(120, 190, 235, .35), transparent 60%),
+      radial-gradient(700px 500px at -10% 30%, rgba(160, 215, 245, .40), transparent 60%),
+      radial-gradient(600px 400px at 60% 110%, rgba(60, 130, 200, .25), transparent 60%),
+      var(--bg);
+  }
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(15, 45, 80, .06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15, 45, 80, .06) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+  }
+  ::selection { background: rgba(63, 180, 230, .25); color: #0a1d38; }
+  img, iframe { max-width: 100%; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-size: .72rem;
+    font-weight: 500;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 1px;
+    background: var(--grad);
+    box-shadow: 0 0 8px var(--cyan);
+  }
+  h1, h2, h3 { font-family: "Space Grotesk", "Segoe UI", sans-serif; font-weight: 500; line-height: 1.1; letter-spacing: -.025em; color: #0a1d38; }
+  h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); margin: 0 0 20px; color: #fff; font-weight: 700; text-shadow: 1px 1px 0 rgba(0, 0, 0, .55), 0 1px 3px rgba(0, 0, 0, .35); }
+  h1 .grad-text { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #fff; }
+  h2 { font-size: clamp(2rem, 3.4vw, 3rem); margin: 0 0 14px; }
+  h3 { font-size: 1.3rem; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .grad-text {
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 255, 255, .72);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border-bottom: 1px solid var(--line);
+  }
+  header::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -1px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cyan), var(--violet), transparent);
+    opacity: .55;
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+    gap: 16px;
+  }
+  .brand { text-decoration: none; display: flex; align-items: center; gap: 12px; }
+  .brand::before {
+    content: "";
+    width: 34px; height: 34px;
+    border-radius: 10px;
+    background:
+      radial-gradient(circle at 50% 50%, var(--cyan) 0 3px, transparent 4px),
+      radial-gradient(circle at 50% 50%, transparent 0 8px, rgba(63, 180, 230,.7) 9px, transparent 10px),
+      radial-gradient(circle at 50% 50%, transparent 0 13px, rgba(15, 63, 122,.6) 14px, transparent 15px),
+      #fff;
+    border: 1px solid var(--line);
+    box-shadow: 0 0 18px -4px rgba(63, 180, 230,.6);
+    flex: none;
+  }
+  .brand strong { display: block; font-family: "Space Grotesk", sans-serif; font-size: 1.08rem; font-weight: 600; letter-spacing: -.01em; }
+  .brand span { display: block; color: var(--muted); font-size: .78rem; margin-top: -2px; font-family: "JetBrains Mono", monospace; letter-spacing: .04em; }
+  nav { display: flex; align-items: center; gap: 24px; }
+  nav a { text-decoration: none; font-size: .93rem; color: #1d3556; transition: color .2s; }
+  nav a:not(.btn):hover { color: var(--accent); text-shadow: 0 0 12px rgba(63, 180, 230,.6); }
+  .nav-toggle {
+    display: none;
+    border: 1px solid var(--line);
+    background: var(--glass);
+    border-radius: 999px;
+    padding: 8px 16px;
+    font: inherit;
+    color: var(--ink);
+  }
+
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 13px 24px;
+    font-weight: 580;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: transform .2s, box-shadow .25s, border-color .25s, background .25s;
+  }
+  .btn-primary {
+    background: linear-gradient(110deg, #1a86c9 0%, #155fa8 50%, #0f3f7a 100%);
+    color: #fff;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.15) inset, 0 8px 30px -8px rgba(63, 180, 230, .7);
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 0 0 1px rgba(255,255,255,.25) inset, 0 12px 40px -6px rgba(15, 63, 122, .8); }
+  nav .btn-primary { padding: 10px 18px; font-size: .9rem; color: #fff; }
+  .btn-ghost { background: var(--glass); color: var(--ink); border-color: var(--line-2); backdrop-filter: blur(8px); }
+  .btn-ghost:hover { border-color: var(--accent); box-shadow: var(--glow); }
+  .btn:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 3px;
+  }
+
+  .hero {
+    position: relative;
+    padding: 72px 0 56px;
+    overflow: hidden;
+  }
+  .rings {
+    position: absolute;
+    right: -12%;
+    top: 50%;
+    width: 900px;
+    height: 900px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .rings span {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    border-radius: 50%;
+    border: 1px solid rgba(63, 180, 230, .55);
+    width: 120px; height: 120px;
+    opacity: 0;
+    animation: wave 7s linear infinite;
+  }
+  .rings span:nth-child(2) { animation-delay: 1.75s; border-color: rgba(140, 205, 240, .5); }
+  .rings span:nth-child(3) { animation-delay: 3.5s; border-color: rgba(15, 63, 122, .5); }
+  .rings span:nth-child(4) { animation-delay: 5.25s; }
+  @keyframes wave {
+    0%   { transform: scale(.3); opacity: 0; }
+    10%  { opacity: .9; }
+    100% { transform: scale(7); opacity: 0; }
+  }
+  .hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 52px;
+    align-items: center;
+  }
+  .lede { font-size: 1.15rem; color: #1f3a5a; max-width: 38rem; }
+  .doctor {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 28px 0 8px;
+  }
+  .doctor img {
+    width: 170px;
+    height: 170px;
+    flex: none;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px var(--cyan), 0 14px 30px -12px rgba(8, 30, 60, .45);
+    background: #e6f3fb;
+  }
+  .doctor strong { display: block; font-size: 1.25rem; color: var(--ink); }
+  .doctor span { font-size: .9rem; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 20px; }
+  .fine {
+    font-size: .86rem;
+    color: var(--muted);
+    max-width: 36rem;
+    padding-left: 14px;
+    border-left: 1px solid var(--line-2);
+  }
+  .video-card {
+    position: relative;
+    margin: 0;
+    background: linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,255,255,.7));
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 12px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 30px 70px -24px rgba(8, 30, 60, .28), 0 0 60px -20px rgba(63, 180, 230, .45);
+  }
+  .video-card::before, .video-card::after {
+    content: "";
+    position: absolute;
+    width: 26px; height: 26px;
+    border: 2px solid var(--cyan);
+    filter: drop-shadow(0 0 6px var(--cyan));
+  }
+  .video-card::before { top: -7px; left: -7px; border-right: 0; border-bottom: 0; border-radius: 10px 0 0 0; }
+  .video-card::after { bottom: -7px; right: -7px; border-left: 0; border-top: 0; border-radius: 0 0 10px 0; border-color: var(--violet); filter: drop-shadow(0 0 6px var(--violet)); }
+  .video-frame {
+    position: relative;
+    padding-top: 56.25%;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #02050a;
+  }
+  .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video-card figcaption {
+    color: var(--muted);
+    font-size: .84rem;
+    padding: 12px 8px 6px;
+  }
+  .video-card a { color: var(--accent); }
+
+  .trust {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    overflow: hidden;
+  }
+  .trust div { padding: 24px 22px; border-right: 1px solid var(--line); transition: background .3s; }
+  .trust div:hover { background: rgba(63, 180, 230, .05); }
+  .trust div:last-child { border-right: 0; }
+  .trust strong {
+    display: block;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 1.6rem;
+    font-weight: 500;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 4px;
+  }
+  .trust span { color: var(--muted); font-size: .9rem; }
+
+  section { padding: 96px 0; position: relative; }
+  .section-head { max-width: 680px; margin-bottom: 40px; }
+  .split { display: grid; grid-template-columns: .9fr 1.1fr; gap: 52px; align-items: start; }
+  .panel, .card, .when article {
+    position: relative;
+    box-shadow: 0 10px 30px -18px rgba(8, 30, 60, .25);
+    background: linear-gradient(160deg, rgba(255,255,255,.92), rgba(255,255,255,.65));
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color .3s, box-shadow .3s, transform .3s;
+  }
+  .card:hover, .when article:hover, .place:hover {
+    border-color: var(--line-2);
+    box-shadow: var(--glow);
+    transform: translateY(-3px);
+  }
+  .card::before, .when article::before, .panel::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 24px; right: 24px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(63, 180, 230,.6), transparent);
+  }
+  .facts { list-style: none; padding: 0; margin: 20px 0 0; }
+  .facts li {
+    position: relative;
+    padding: 13px 0 13px 20px;
+    border-top: 1px solid var(--line);
+    color: #3a5470;
+  }
+  .facts li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 22px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 10px var(--cyan);
+  }
+  .facts b { display: block; font-weight: 580; color: #0a1d38; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { min-height: 190px; }
+  .card p, .when article p, .panel p { color: #3a5470; }
+  .num {
+    font-family: "JetBrains Mono", monospace;
+    font-size: .95rem;
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--line-2);
+    color: var(--accent);
+    background: rgba(63, 180, 230, .06);
+    box-shadow: 0 0 16px -6px var(--cyan);
+  }
+  .when {
+    background: linear-gradient(180deg, transparent, rgba(140, 205, 240, .05) 30%, rgba(15, 63, 122, .05) 70%, transparent);
+  }
+  .when-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+  .therapy {
+    background:
+      radial-gradient(700px 360px at 15% 0%, rgba(140, 200, 240, .35), transparent 60%),
+      radial-gradient(700px 360px at 90% 100%, rgba(60, 130, 200, .25), transparent 60%),
+      #b5d9d3;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .therapy::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-radial-gradient(circle at 100% 0%, transparent 0 38px, rgba(63, 180, 230, .05) 39px, transparent 40px);
+    pointer-events: none;
+  }
+  .therapy .wrap { position: relative; }
+  .note {
+    margin-top: 24px;
+    padding: 16px 20px;
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--violet);
+    border-radius: 0 14px 14px 0;
+    background: rgba(15, 63, 122, .06);
+    color: #123f73;
+  }
+
+  .places { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .place h3 { margin-top: 6px; }
+  .place a { color: var(--accent); font-weight: 580; text-decoration: none; border-bottom: 1px solid rgba(63, 180, 230,.35); }
+  .place a:hover { border-color: var(--accent); text-shadow: 0 0 10px rgba(63, 180, 230,.5); }
+
+  .book {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 40px;
+    align-items: start;
+  }
+  form { display: grid; gap: 14px; }
+  label { font-size: .8rem; font-weight: 500; display: grid; gap: 7px; font-family: "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  input, select, textarea {
+    font: inherit;
+    font-family: Outfit, sans-serif;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 1rem;
+    padding: 13px 15px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    width: 100%;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(63, 180, 230, .15), 0 0 20px -6px var(--cyan); }
+  select option { background: var(--bg-2); }
+  textarea { min-height: 110px; resize: vertical; }
+  ::placeholder { color: #8496ad; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-ok {
+    display: none;
+    background: rgba(63, 180, 230, .08);
+    border: 1px solid var(--line-2);
+    color: var(--accent);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .legal { font-size: .8rem; color: #3d5675; }
+
+  footer {
+    position: relative;
+    background: #aed3cd;
+    color: var(--muted);
+    padding: 40px 0 30px;
+    font-size: .9rem;
+    border-top: 1px solid var(--line);
+  }
+  footer::before {
+    content: "";
+    position: absolute;
+    top: -1px; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cyan), var(--violet), transparent);
+  }
+  footer a { color: var(--accent); }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  /* scroll reveal (only when JS is running) */
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .rings span { animation: none; opacity: .25; }
+    .rings span:nth-child(1) { transform: scale(2); }
+    .rings span:nth-child(2) { transform: scale(3.5); }
+    .rings span:nth-child(3) { transform: scale(5); }
+    .rings span:nth-child(4) { transform: scale(6.5); }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+    .btn, .card, .panel, .when article { transition: none; }
+  }
+
+  @media (max-width: 860px) {
+    .hero-grid, .split, .book, .places, .when-grid, .cards, .trust, .form-row {
+      grid-template-columns: 1fr;
+    }
+    .rings { right: -60%; top: 20%; width: 700px; height: 700px; opacity: .6; }
+    .trust div { border-right: 0; border-bottom: 1px solid var(--line); }
+    .trust div:last-child { border-bottom: 0; }
+    nav {
+      display: none;
+      position: absolute;
+      top: 74px;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, .97);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 20px 20px;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    nav.open { display: flex; }
+    .nav-toggle { display: inline-flex; }
+    section { padding: 68px 0; }
+    .hero { padding: 48px 0 40px; }
+    .doctor img { width: 130px; height: 130px; }
+  }
+
+  /* ---- bright green → deep teal (Uromed palette), section by section ---- */
+  #medico   { background: var(--gloss), linear-gradient(180deg, #00c43a, #00b043); }
+  #quando   { background: var(--gloss), linear-gradient(180deg, #00b043, #009f4a); }
+  #percorso { background: var(--gloss), linear-gradient(180deg, #009f4a, #018f52); }
+  #onde     { background: var(--gloss), linear-gradient(180deg, #018f52, #017d57); border: 0; }
+  #onde::before { display: none; }
+  #sedi     { background: var(--gloss), linear-gradient(180deg, #017d57, #02665e); }
+  #prenota  { background: var(--gloss), linear-gradient(180deg, #02665e, #014d47); }
+  footer    { background: linear-gradient(180deg, #014d47, #013531); color: #c9f3e4; border-top: 0; }
+  footer a  { color: #8dffbe; }
+  #onde .section-head .muted { color: #04182c; }
+  #onde .note { background: rgba(255,255,255,.9); color: #0f3f7a; }
+  /* text sitting directly on the dark teal */
+  #sedi .section-head h2, #prenota .book > div h2 { color: #fff; }
+  #sedi .section-head .muted, #prenota .book > div .muted { color: #e2fff2; }
+  #sedi .section-head .eyebrow, #prenota .book > div .eyebrow { color: #9dffc4; }
+  #prenota .book > div .btn-primary { box-shadow: 0 0 0 1px rgba(255,255,255,.35) inset, 0 10px 30px -8px rgba(0,0,0,.5); }
+
+  /* ---- plain background (no grid, no clouds) ---- */
+  body::before { background: radial-gradient(1200px 520px at 25% -8%, rgba(255,255,255,.45), transparent 60%), linear-gradient(115deg, transparent 33%, rgba(255,255,255,.18) 45%, rgba(255,255,255,.05) 50%, rgba(255,255,255,0) 58%), linear-gradient(115deg, transparent 62%, rgba(255,255,255,.10) 66%, rgba(255,255,255,0) 70%), radial-gradient(900px 500px at 100% 100%, rgba(0,60,40,.18), transparent 60%), var(--bg); }
+  body::after { display: none; }
+  #medico, #quando { overflow: hidden; }
+  #medico > .wrap, #quando > .wrap { position: relative; z-index: 1; }
+
+  .btn-call {
+    margin: 14px 0 4px;
+    background: #fff;
+    color: #0f3f7a;
+    border-color: rgba(15, 63, 122, .25);
+    box-shadow: 0 10px 28px -10px rgba(8, 30, 60, .45);
+    font-size: 1.05rem;
+  }
+  .btn-call svg { color: #1a86c9; }
+  .btn-call { animation: callBlink 1.6s ease-in-out infinite; }
+  .btn-call:hover { animation-play-state: paused; }
+  @keyframes callBlink {
+    0%, 100% { background: #fff; color: #0f3f7a; box-shadow: 0 0 0 0 rgba(26, 134, 201, .55), 0 10px 28px -10px rgba(8, 30, 60, .45); }
+    50%      { background: #1a86c9; color: #fff; box-shadow: 0 0 0 12px rgba(26, 134, 201, 0), 0 10px 28px -10px rgba(8, 30, 60, .45); }
+  }
+  .btn-call svg { animation: callIcon 1.6s ease-in-out infinite; }
+  @keyframes callIcon { 0%, 100% { color: #1a86c9; } 50% { color: #fff; } }
+  @media (prefers-reduced-motion: reduce) { .btn-call, .btn-call svg { animation: none; } }
+  .btn-call:hover { transform: translateY(-1px); border-color: #1a86c9; box-shadow: 0 14px 34px -10px rgba(8, 30, 60, .55); }
+  /* ---- body scan illustration (from the Uromed site) ---- */
+  .hero-side { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+  .hero-side .body-card { width: 100%; }
+  .video-block { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .video-title { margin: 0; font-family: "Space Grotesk", "Segoe UI", sans-serif; font-size: 1.15rem; font-weight: 700; color: #fff; text-shadow: 0 1px 8px rgba(0, 50, 40, .45); text-align: center; }
+  .body-card { position: relative; height: 340px; display: grid; place-items: center; padding: 18px; border-radius: 22px; background: rgba(0, 60, 52, .32); border: 1px solid rgba(255, 255, 255, .25); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 25px 50px -20px rgba(0, 40, 30, .45); }
+  .body-card { overflow: hidden; }
+  .body-card .body-svg { display: block; width: auto; height: 304px; max-width: 100%; }
+  .body-svg .organs { animation: organPulse 3s ease-in-out infinite; }
+  .body-svg .scan { animation: bodyScan 4s ease-in-out infinite; opacity: .8; filter: drop-shadow(0 0 6px #fff3a8); }
+  @keyframes organPulse { 0%,100% { opacity: .85; } 50% { opacity: 1; filter: drop-shadow(0 0 10px #5eead4); } }
+  @keyframes bodyScan { 0% { transform: translateY(20px); opacity: 0; } 15% { opacity: .8; } 85% { opacity: .8; } 100% { transform: translateY(340px); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .body-svg .organs { animation: none; } .body-svg .scan { display: none; } }
+  @media (max-width: 900px) { .body-card { height: 260px; } .body-card .body-svg { height: 224px; } }
+  .hero-side .video-card { width: 260px; max-width: 100%; }
+  .hero-side .video-card figcaption { font-size: .78rem; }
+  /* ---- moving shine across the hero ---- */
+  .hero::after { content: ""; position: absolute; inset: -20% -10%; z-index: 0; pointer-events: none; background: linear-gradient(115deg, transparent 42%, rgba(255,255,255,.22) 49%, rgba(255,255,255,.06) 53%, transparent 58%); transform: translateX(-60%); animation: heroShine 9s ease-in-out infinite; }
+  @keyframes heroShine { 0%, 15% { transform: translateX(-60%); } 55%, 100% { transform: translateX(60%); } }
+  @media (prefers-reduced-motion: reduce) { .hero::after { animation: none; opacity: .5; transform: none; } }
+  .doctor img { object-position: center 22%; }
+  .hero-side .btn-ghost { margin-top: 4px; }
+
+  /* ================= MOBILE & RESPONSIVE (all screens, all browsers) ================= */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  @supports (overflow: clip) { body { overflow-x: clip; } }
+  img, iframe, video, svg { max-width: 100%; }
+  h1, h2, h3 { overflow-wrap: break-word; }
+  a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+
+  /* hamburger button */
+  .nav-toggle {
+    width: 46px; height: 46px; padding: 0;
+    flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+    border-radius: 14px; border: 1px solid var(--line);
+    background: rgba(255, 255, 255, .85);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    box-shadow: 0 6px 18px -10px rgba(0, 40, 30, .45);
+    cursor: pointer; flex: none;
+  }
+  .nav-toggle span { display: block; width: 22px; height: 2.5px; border-radius: 2px; background: var(--ink); transition: transform .3s ease, opacity .2s ease; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+  .nav-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  /* tablets and phones: menu goes into the hamburger */
+  @media (max-width: 1024px) {
+    .nav-toggle { display: inline-flex; }
+    nav {
+      display: none;
+      position: absolute; top: 100%; left: 0; right: 0;
+      flex-direction: column; align-items: stretch; gap: 0;
+      padding: 6px 20px 20px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 24px 40px -24px rgba(0, 40, 30, .45);
+      max-height: calc(100vh - 74px); overflow-y: auto; -webkit-overflow-scrolling: touch;
+    }
+    nav.open { display: flex; animation: navIn .25s ease; z-index: 30; }
+    nav a:not(.btn) { display: block; padding: 15px 4px; font-size: 1.08rem; border-bottom: 1px solid var(--line); }
+    nav .btn-primary { margin-top: 16px; width: 100%; padding: 14px 18px; font-size: 1rem; }
+    @keyframes navIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+    .hero-grid { gap: 36px; }
+  }
+
+  /* phones */
+  @media (max-width: 860px) {
+    .hero-side { margin-top: 8px; }
+    .hero-side .video-card { width: 100%; max-width: 380px; }
+    .hero-side .body-card { width: 100%; max-width: 460px; }
+  }
+  @media (max-width: 560px) {
+    .wrap { width: calc(100% - 32px); }
+    .bar { min-height: 64px; gap: 10px; }
+    nav { max-height: calc(100vh - 64px); }
+    .brand { gap: 10px; min-width: 0; }
+    .brand::before { width: 30px; height: 30px; }
+    .brand strong { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand span { display: none; }
+    .brand > * { min-width: 0; }
+    section { padding: 56px 0; }
+    .hero { padding: 36px 0 36px; }
+    h1 { font-size: clamp(2rem, 9.4vw, 2.6rem); line-height: 1.08; }
+    h2 { font-size: clamp(1.55rem, 7vw, 2.1rem); }
+    .lede { font-size: 1.02rem; }
+    .doctor { gap: 16px; margin-top: 22px; }
+    .doctor img, .doctor .monogram { width: 104px; height: 104px; }
+    .doctor .monogram { font-size: 2rem; }
+    .doctor strong { font-size: 1.1rem; }
+    .btn-call, .actions .btn, .book .btn { width: 100%; }
+    .actions { margin: 18px 0 16px; }
+    .body-card { height: 240px; padding: 14px; }
+    .body-card .body-svg { height: 210px; }
+    .hero-side .btn-ghost { width: 100%; max-width: 380px; }
+    .trust div { padding: 18px 18px; }
+    .panel, .card, .when article { padding: 22px 20px; }
+    .places .panel, .book .panel { padding: 22px 20px; }
+    .prices li { flex-wrap: wrap; }
+    footer .foot { gap: 14px; }
+  }
+  @media (max-width: 360px) {
+    .wrap { width: calc(100% - 24px); }
+    h1 { font-size: 1.85rem; }
+    .doctor { flex-direction: column; align-items: flex-start; }
+  }
+  /* phones in landscape */
+  @media (max-height: 500px) and (orientation: landscape) {
+    nav { max-height: calc(100vh - 64px); }
+    .hero { padding: 28px 0; }
+  }
+  /* ================= VIVID THEME: royal blue + electric cyan + violet ================= */
+  :root {
+    --bg: #0a1f7a;
+    --cyan: #00e1ff; --cyan-2: #2f6bff; --violet: #9b5cff; --accent: #0a6cff;
+    --grad: linear-gradient(110deg, #00e1ff 0%, #2f6bff 48%, #9b5cff 100%);
+    --line-2: rgba(0, 225, 255, .55);
+    --glow: 0 0 0 1px rgba(0, 225, 255, .4), 0 14px 44px -10px rgba(0, 225, 255, .6);
+  }
+  body::before { background:
+      radial-gradient(900px 600px at 8% -5%, rgba(0, 225, 255, .38), transparent 60%),
+      radial-gradient(800px 600px at 96% 18%, rgba(155, 92, 255, .5), transparent 60%),
+      linear-gradient(160deg, #0d32c9 0%, #0a1f7a 48%, #081457 100%); }
+
+  /* moving aurora in the hero */
+  .aurora { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .aurora i { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .7; animation: drift 16s ease-in-out infinite alternate; }
+  .aurora i:nth-child(1) { width: 520px; height: 520px; background: #00e1ff; top: -180px; left: -120px; opacity: .45; }
+  .aurora i:nth-child(2) { width: 460px; height: 460px; background: #9b5cff; top: 10%; right: -140px; animation-duration: 20s; }
+  .aurora i:nth-child(3) { width: 380px; height: 380px; background: #2f6bff; bottom: -160px; left: 35%; animation-duration: 24s; }
+  @keyframes drift { to { transform: translate(80px, 60px) scale(1.15); } }
+
+  /* sections: deep, saturated blues with one bold electric band */
+  #medico   { background: var(--gloss), radial-gradient(700px 400px at 90% 10%, rgba(0,225,255,.18), transparent 60%), linear-gradient(180deg, #0a1f7a, #0b1a6b); }
+  #quando   { background: var(--gloss), radial-gradient(700px 400px at 10% 90%, rgba(155,92,255,.25), transparent 60%), linear-gradient(180deg, #0b1a6b, #0f1768); }
+  #percorso { background: var(--gloss), linear-gradient(180deg, #0f1768, #0c1560); }
+  #onde     { background: var(--gloss), radial-gradient(800px 420px at 85% 0%, rgba(0,225,255,.45), transparent 60%), linear-gradient(125deg, #1340ff 0%, #4a2dff 55%, #8a2cff 100%); }
+  #sedi     { background: var(--gloss), linear-gradient(180deg, #0c1560, #091150); }
+  #prenota  { background: var(--gloss), radial-gradient(700px 420px at 15% 30%, rgba(0,225,255,.2), transparent 60%), linear-gradient(180deg, #091150, #060c3a); }
+  footer    { background: linear-gradient(180deg, #060c3a, #030722); color: #b8c6f5; border-top: 0; }
+  footer a  { color: #7ff0ff; }
+  section + section::before, .trust + section::before { content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px; background: linear-gradient(90deg, transparent, rgba(0,225,255,.7), rgba(155,92,255,.7), transparent); }
+
+  /* header: dark glass */
+  header { background: rgba(8, 18, 90, .72); border-bottom-color: rgba(255,255,255,.12); }
+  header::after { opacity: 1; height: 2px; }
+  .brand strong { color: #fff; }
+  .brand span { color: #9fb4ff; }
+  nav a:not(.btn) { color: #e3ecff; }
+  nav a:not(.btn):hover { color: #00e1ff; text-shadow: 0 0 14px rgba(0,225,255,.8); }
+  @media (max-width: 1024px) {
+    nav { background: #0a1a66; border-bottom-color: rgba(255,255,255,.12); }
+    nav a:not(.btn) { border-bottom-color: rgba(255,255,255,.12); }
+    .nav-toggle { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.25); }
+    .nav-toggle span { background: #fff; }
+  }
+
+  /* text directly on the blue */
+  .hero .eyebrow, .section-head .eyebrow, #prenota .book > div .eyebrow { color: #7ff0ff; }
+  .eyebrow::before { background: var(--grad); box-shadow: 0 0 10px #00e1ff; }
+  .hero .lede { color: #e3ecff; }
+  .hero .fine { color: #c8d4ff; border-left-color: rgba(0, 225, 255, .6); }
+  .doctor strong { color: #fff; }
+  .doctor span { color: #c8d4ff; }
+  .section-head h2, #prenota .book > div h2 { color: #fff; }
+  .section-head .muted, #onde .section-head .muted, #prenota .book > div .muted { color: #d2dcff; }
+  #onde .section-head .eyebrow { color: #fff; }
+  h1 .grad-text { background: linear-gradient(90deg, #00e1ff, #ffffff 35%, #c9a6ff 65%, #00e1ff); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 22px rgba(0, 225, 255, .45)); animation: textFlow 8s linear infinite; }
+  @keyframes textFlow { to { background-position: 300% 0; } }
+
+  /* doctor photo: glowing ring */
+  .doctor img { box-shadow: 0 0 0 3px #00e1ff, 0 0 0 8px rgba(155, 92, 255, .55), 0 0 50px rgba(0, 225, 255, .55); animation: ringGlow 3.5s ease-in-out infinite; }
+  @keyframes ringGlow { 50% { box-shadow: 0 0 0 3px #9b5cff, 0 0 0 8px rgba(0, 225, 255, .55), 0 0 70px rgba(155, 92, 255, .7); } }
+
+  /* buttons */
+  .btn-primary { background: linear-gradient(110deg, #00c6ff, #2f6bff 50%, #9b5cff); background-size: 200% 100%; color: #fff; border: 0; box-shadow: 0 0 0 1px rgba(255,255,255,.25) inset, 0 12px 34px -8px rgba(0, 200, 255, .75); animation: btnFlow 6s ease-in-out infinite alternate; }
+  .btn-primary:hover { box-shadow: 0 0 0 1px rgba(255,255,255,.4) inset, 0 16px 44px -6px rgba(155, 92, 255, .9); }
+  @keyframes btnFlow { to { background-position: 100% 0; } }
+  .btn-ghost { background: rgba(255,255,255,.1); color: #fff; border-color: rgba(0,225,255,.5); }
+
+  /* cards: white, with electric edges and glow */
+  .panel, .card, .when article { background: #fff; border-color: transparent; box-shadow: 0 0 0 1px rgba(0, 225, 255, .35), 0 24px 50px -22px rgba(0, 0, 40, .7); }
+  .card:hover, .when article:hover, .place:hover { box-shadow: 0 0 0 2px #00e1ff, 0 0 46px -6px rgba(0, 225, 255, .75); }
+  .num { background: var(--grad); color: #fff; border: 0; font-weight: 700; box-shadow: 0 6px 18px -6px rgba(47, 107, 255, .8); }
+  .facts li::before { background: var(--grad); box-shadow: 0 0 10px #00e1ff; }
+  .trust { background: #fff; border: 0; box-shadow: 0 0 0 1px rgba(0,225,255,.4), 0 30px 60px -25px rgba(0,0,40,.8); }
+  .trust strong { font-size: 2rem; font-weight: 700; }
+  .body-card { background: rgba(255, 255, 255, .08); border-color: rgba(0, 225, 255, .5); box-shadow: 0 0 70px -12px rgba(0, 225, 255, .55), 0 25px 50px -20px rgba(0, 0, 40, .7); }
+  .video-title { text-shadow: 0 0 18px rgba(0, 225, 255, .6); }
+  #onde .note { background: #fff; color: #0f2a8a; border-left: 4px solid #00e1ff; }
+
+  /* scroll progress */
+  .progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 100; background: var(--grad); box-shadow: 0 0 12px #00e1ff; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .aurora i, h1 .grad-text, .doctor img, .btn-primary { animation: none; }
+  }
+  /* ================= MOBILE: less text + swipe carousels ================= */
+  .dots { display: none; }
+  @media (max-width: 760px) {
+    section { padding: 52px 0; }
+    .section-head { margin-bottom: 22px; }
+    /* less text */
+    .hero .fine, .hero-side .body-card, .video-card figcaption,
+    .section-head .muted, #prenota .book > div .muted,
+    #medico .panel > p:first-child { display: none; }
+    .hero .lede { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+    .legal { font-size: .74rem; }
+    /* swipe rows */
+    .trust, .when-grid, .cards, .places {
+      display: flex !important; grid-template-columns: none !important;
+      overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+      gap: 14px; padding: 6px 2px 10px; scrollbar-width: none;
+    }
+    .trust::-webkit-scrollbar, .when-grid::-webkit-scrollbar, .cards::-webkit-scrollbar, .places::-webkit-scrollbar { display: none; }
+    .when-grid > *, .cards > *, .places > * { flex: 0 0 84%; min-width: 0; scroll-snap-align: start; }
+    .trust { background: none !important; box-shadow: none !important; border: 0; border-radius: 0; }
+    .trust > div { flex: 0 0 62%; min-width: 0; scroll-snap-align: start; background: #fff; border: 0 !important; border-radius: 18px; box-shadow: 0 0 0 1px rgba(0,225,255,.4), 0 16px 30px -18px rgba(0,0,40,.8); }
+    .card:hover, .when article:hover, .place:hover { transform: none; }
+    /* dots under each row */
+    .dots { display: flex; justify-content: center; gap: 8px; margin: 6px 0 0; }
+    .dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; background: rgba(255,255,255,.35); transition: width .25s, background .25s; cursor: pointer; }
+    .dots button.on { width: 22px; background: #00e1ff; box-shadow: 0 0 10px #00e1ff; }
+    .dots button::before { content: ""; display: block; margin: -18px; height: 44px; }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inizio">
+      <strong>Prof. Fulvio Colombo</strong>
+      <span>Urologo e andrologo · Bologna</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+    <nav id="menu">
+      <a href="#medico">Il medico</a>
+      <a href="#percorso">Percorso</a>
+      <a href="#onde">Terapie</a>
+      <a href="#sedi">Dove riceve</a>
+      <a href="#prenota" class="btn btn-primary">Prenota una visita</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inizio">
+  <section class="hero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Andrologia a Bologna</p>
+        <h1>Disfunzione erettile: <span class="grad-text">una valutazione riservata</span>, con uno specialista.</h1>
+        <p class="lede">Il Prof. Fulvio Colombo dirige dal 2009 l’Andrologia del Policlinico S.Orsola di Bologna. In visita chiarisce la causa del disturbo e indica il percorso adatto: dalla terapia medica fino, quando è indicata, alla chirurgia protesica.</p>
+        <div class="doctor">
+          <img src="prof-colombo.jpg" alt="Il Prof. Fulvio Colombo" width="170" height="170">
+          <div>
+            <strong>Prof. Fulvio Colombo</strong>
+            <span>Urologo e andrologo · Bologna</span>
+          </div>
+        </div>
+        <a class="btn btn-call" href="tel:+39051442094">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Chiama lo studio
+        </a>
+        <div class="actions">
+          <a class="btn btn-primary" href="#prenota">Richiedi un appuntamento</a>
+        </div>
+        <p class="fine">La visita è il primo passo. Nessun trattamento viene proposto prima di una valutazione urologica e andrologica.</p>
+      </div>
+      <div class="hero-side">
+        <div class="body-card" aria-hidden="false">
+          <svg class="body-svg" viewBox="0 0 200 360" fill="none" role="img" aria-label="Illustrazione del corpo umano con l’apparato urinario">
+            <defs>
+              <linearGradient id="bodyFill" x1="100" y1="0" x2="100" y2="360" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/>
+              </linearGradient>
+              <radialGradient id="organGlow"><stop stop-color="#5eead4" stop-opacity=".55"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="100" cy="180" r="150" fill="url(#organGlow)" opacity=".35"/>
+            <ellipse cx="100" cy="38" rx="21" ry="25" fill="url(#bodyFill)" stroke="rgba(255,255,255,.85)" stroke-width="2"/>
+            <path d="M92 62 L92 78 C78 82 62 84 54 92 C46 100 44 116 42 134 L36 196 C35 206 34 214 36 222 C38 228 46 228 46 220 L50 160 C52 146 56 130 60 118 L62 150 C62 170 60 186 62 200 C60 214 62 228 66 240 L72 320 C72 334 70 342 78 344 L90 344 C92 338 90 330 90 322 L96 238 Q100 230 104 238 L110 322 C110 330 108 338 110 344 L122 344 C130 342 128 334 128 320 L134 240 C138 228 140 214 138 200 C140 186 138 170 138 150 L140 118 C144 130 148 146 150 160 L154 220 C154 228 162 228 164 222 C166 214 165 206 164 196 L158 134 C156 116 154 100 146 92 C138 84 122 82 108 78 L108 62 Z" fill="url(#bodyFill)" stroke="rgba(255,255,255,.85)" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M100 96 V200" stroke="rgba(255,255,255,.25)" stroke-width="1.5" stroke-dasharray="3 5"/>
+            <g class="organs">
+              <circle cx="100" cy="180" r="48" fill="url(#organGlow)"/>
+              <path d="M86 138 C76 136 72 148 74 158 C76 168 84 172 90 166 C86 160 86 150 90 146 C92 142 90 138 86 138 Z" fill="#5eead4" stroke="#fff" stroke-width="1.5"/>
+              <path d="M114 138 C124 136 128 148 126 158 C124 168 116 172 110 166 C114 160 114 150 110 146 C108 142 110 138 114 138 Z" fill="#5eead4" stroke="#fff" stroke-width="1.5"/>
+              <path d="M88 162 C92 180 92 196 96 210 M112 162 C108 180 108 196 104 210" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M100 206 C110 206 114 212 113 220 C112 228 106 232 100 232 C94 232 88 228 87 220 C86 212 90 206 100 206 Z" fill="#5eead4" stroke="#fff" stroke-width="1.5"/>
+            </g>
+            <line class="scan" x1="30" x2="170" y1="0" y2="0" stroke="#fff3a8" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <a class="btn btn-ghost" href="#medico">Conosci il professore</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust" aria-label="Formazione e attività">
+    <div><strong>1996</strong><span>Responsabile della Struttura Semplice di Andrologia</span></div>
+    <div><strong>2001</strong><span>Responsabile del Servizio di Andrologia, Ospedale S. Giuseppe di Milano</span></div>
+    <div><strong>2009</strong><span>Direttore dell’Andrologia, Policlinico S.Orsola di Bologna</span></div>
+    <div><strong>400+</strong><span>Impianti protesici penieni eseguiti</span></div>
+  </div>
+
+  <section id="medico">
+    <div class="wrap split">
+      <div class="section-head">
+        <p class="eyebrow">Chi visita</p>
+        <h2>Oltre trent’anni di chirurgia andrologica.</h2>
+        <p class="muted">Le informazioni qui riportate provengono dal profilo pubblico del Prof. Colombo su andrologiabologna.it.</p>
+      </div>
+      <div class="panel">
+        <p>Si è formato sotto la guida del Prof. Enrico Pisani e del Prof. Edoardo Austoni, frequentando per oltre 15 anni, come Assistente di ruolo a tempo pieno, la 1^ Clinica Urologica del Policlinico Universitario.</p>
+        <p>In questo periodo si è dedicato in particolare alla chirurgia ricostruttiva dei genitali maschili, consolidando l’esperienza con congressi internazionali e collaborazioni con i maggiori centri europei di chirurgia andrologica.</p>
+        <ul class="facts">
+          <li><b>Dal 2009</b> Direttore della Struttura Dipartimentale Andrologia, Azienda Ospedaliero-Universitaria di Bologna, Policlinico S.Orsola.</li>
+          <li><b>2001–2009</b> Primo Aiuto e Responsabile del Servizio di Andrologia, Clinica Urologica dell’Ospedale S. Giuseppe di Milano.</li>
+          <li><b>Insegnamento</b> Docente della Scuola di Specializzazione in Urologia dell’Università di Milano (2003–2008) e di Bologna (dal 2009).</li>
+          <li><b>2006</b> Idoneo, primo classificato, al Concorso Nazionale per Professore Universitario di II fascia (MED 24).</li>
+          <li><b>Formazione di colleghi</b> Dal 1991 docente e operatore in oltre 150 corsi per medici e operatori sanitari.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="when" id="quando">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Quando ha senso una visita</p>
+        <h2>La disfunzione erettile è frequente. Rimandarla non la chiarisce.</h2>
+        <p class="muted">Può avere origine vascolare, ormonale, neurologica, farmacologica o psicologica. A volte segnala anche un rischio cardiovascolare o metabolico. Per questo la valutazione è medica, non un questionario online.</p>
+      </div>
+      <div class="when-grid">
+        <article>
+          <h3>Ha senso parlarne se</h3>
+          <p>l’erezione è meno affidabile da tempo, i farmaci orali non bastano o non sono tollerati, compare una curvatura del pene, oppure il problema è insorto dopo un intervento alla prostata.</p>
+        </article>
+        <article>
+          <h3>In visita si definisce</h3>
+          <p>la causa più probabile, gli esami utili e quale percorso sia appropriato: terapia medica, trattamento della curvatura o, nei casi selezionati, chirurgia protesica.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="percorso">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Come si svolge</p>
+        <h2>Tre passi, senza scorciatoie.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>Colloquio riservato</h3>
+          <p>Storia clinica, farmaci, abitudini e obiettivi, in un ambiente discreto.</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>Inquadramento</h3>
+          <p>Visita andrologica e, se servono, esami mirati. La terapia segue la diagnosi, non il contrario.</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>Percorso indicato</h3>
+          <p>Proposta spiegata in modo chiaro, con i limiti reali del trattamento scelto e il controllo nel tempo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="therapy" id="onde">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Ambiti di cura</p>
+        <h2>Dalla terapia medica alla chirurgia ricostruttiva.</h2>
+        <p class="muted">Il Prof. Colombo si occupa dell’intero spettro dell’andrologia, con un’esperienza particolare nella chirurgia dei genitali maschili.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Disfunzione erettile</h3>
+          <p>Inquadramento della causa e percorso graduale: si parte dalle terapie meno invasive e si valuta la chirurgia solo quando le altre opzioni non bastano.</p>
+        </article>
+        <article class="card">
+          <h3>Protesi peniene</h3>
+          <p>Impianti protesici penieni per i casi selezionati, con un’esperienza di oltre 400 impianti eseguiti.</p>
+        </article>
+        <article class="card">
+          <h3>Malattia di La Peyronie</h3>
+          <p>Valutazione e chirurgia della curvatura acquisita (Induratio Penis Plastica) e della curvatura congenita.</p>
+        </article>
+      </div>
+      <p class="note">Si occupa anche di infertilità maschile, eiaculazione precoce, priapismo, traumi e neoplasie genitali. Ogni indicazione chirurgica viene discussa in visita, con rischi, benefici e alternative.</p>
+    </div>
+  </section>
+
+  <section id="sedi">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Dove riceve</p>
+        <h2>A Bologna, in Viale XII Giugno.</h2>
+        <p class="muted">Sede e recapiti pubblicati per le prenotazioni. Conviene confermare giorno e orario direttamente con lo studio.</p>
+      </div>
+      <div class="places">
+        <article class="panel place">
+          <p class="eyebrow">Next Fertility GynePro</p>
+          <h3>Viale XII Giugno, 20</h3>
+          <p>40124 Bologna</p>
+          <p><a href="tel:+39051442094">051 442094</a></p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Viale+XII+Giugno+20+40124+Bologna" target="_blank" rel="noopener">Apri la mappa</a></p>
+        </article>
+        <article class="panel place">
+          <p class="eyebrow">Prenotazione online</p>
+          <h3>MioDottore</h3>
+          <p>Scegli giorno e orario disponibili e ricevi la conferma.</p>
+          <p><a href="https://www.miodottore.it/profilo/fulvio-colombo" target="_blank" rel="noopener">Prenota su MioDottore</a></p>
+          <p><a href="mailto:info@andrologiabologna.it">info@andrologiabologna.it</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prenota">
+    <div class="wrap book">
+      <div>
+        <p class="eyebrow">Appuntamento</p>
+        <h2>Prenota una visita con discrezione.</h2>
+        <p class="muted">Il modo più diretto è telefonare allo studio o prenotare su MioDottore. Il modulo prepara un’email con i dati inseriti: non salva nulla su un server.</p>
+        <p><a class="btn btn-primary" href="tel:+39051442094">Chiama lo studio</a></p>
+      </div>
+      <form class="panel" id="richiesta" action="mailto:info@andrologiabologna.it" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label>Nome
+            <input name="nome" required autocomplete="name">
+          </label>
+          <label>Telefono
+            <input name="telefono" type="tel" required autocomplete="tel">
+          </label>
+        </div>
+        <label>Email
+          <input name="email" type="email" required autocomplete="email">
+        </label>
+        <label>Motivo della visita
+          <select name="motivo">
+            <option>Disfunzione erettile</option>
+            <option>Curvatura / La Peyronie</option>
+            <option>Infertilità maschile</option>
+            <option>Altro / preferisco non specificare</option>
+          </select>
+        </label>
+        <label>Note (facoltative)
+          <textarea name="note" placeholder="Fascia oraria preferita. Nessun obbligo di descrivere il problema."></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Prepara la richiesta</button>
+        <p class="form-ok" id="ok" role="status">Si apre il programma di posta con il messaggio pronto. Se non si apre, chiama lo studio al 051 442094.</p>
+        <p class="legal">Inviando la richiesta accetti che nome e recapito siano usati solo per ricontattarti sull’appuntamento. Questo sito non sostituisce una visita medica.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>Prof. Fulvio Colombo · Urologo e andrologo · Bologna<br>Direttore della Struttura Dipartimentale Andrologia, Policlinico S.Orsola.</p>
+    <p>Contenuti informativi. Non costituiscono una diagnosi e non promettono un esito. Ogni indicazione terapeutica è definita solo dopo la visita.<br>
+    Fonte: <a href="https://andrologiabologna.it/dr-fulvio-colombo/">andrologiabologna.it</a></p>
+  </div>
+</footer>
+<script>
+  const toggle = document.querySelector(".nav-toggle");
+  const menu = document.querySelector("#menu");
+  toggle.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menu.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.querySelector("#richiesta").addEventListener("submit", () => {
+    document.querySelector("#ok").style.display = "block";
+  });
+  const revealItems = document.querySelectorAll(".section-head, .card, .panel, .when article, .trust, .video-card, .note");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: .12, rootMargin: "0px 0px -40px 0px" });
+    revealItems.forEach((el, i) => {
+      el.classList.add("reveal");
+      el.style.transitionDelay = (i % 3) * 80 + "ms";
+      io.observe(el);
+    });
+  }
+
+  // ---- hamburger menu: label, Esc, tap outside, resize ----
+  (function () {
+    const t = document.querySelector(".nav-toggle"), m = document.querySelector("#menu");
+    if (!t || !m) return;
+    const sync = () => {
+      const open = m.classList.contains("open");
+      t.setAttribute("aria-expanded", open ? "true" : "false");
+      t.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu");
+    };
+    const close = () => { m.classList.remove("open"); sync(); };
+    t.addEventListener("click", sync);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && m.classList.contains("open")) { close(); t.focus(); } });
+    document.addEventListener("click", (e) => { if (m.classList.contains("open") && !m.contains(e.target) && !t.contains(e.target)) close(); });
+    window.addEventListener("resize", () => { if (window.innerWidth > 1024) close(); });
+  })();
+</script>
+<script>
+  {
+    const bar = document.getElementById("progress");
+    const upd = () => { const h = document.documentElement; bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100 + "%"; };
+    addEventListener("scroll", upd, { passive: true }); upd();
+  }
+</script>
+<script>
+  {
+    document.querySelectorAll(".trust, .when-grid, .cards, .places").forEach((row) => {
+      const items = [...row.children].filter((el) => el.tagName !== "SCRIPT");
+      if (items.length < 2) return;
+      const dots = document.createElement("div");
+      dots.className = "dots";
+      dots.innerHTML = items.map((_, i) => `<button type="button" aria-label="${i + 1} / ${items.length}"></button>`).join("");
+      row.after(dots);
+      const btns = [...dots.children];
+      const mark = () => {
+        const x = Math.abs(row.scrollLeft);
+        let best = 0, bestD = Infinity;
+        items.forEach((it, i) => { const d = Math.abs(it.offsetLeft - items[0].offsetLeft - x); if (d < bestD) { bestD = d; best = i; } });
+        btns.forEach((b, i) => b.classList.toggle("on", i === best));
+      };
+      btns.forEach((b, i) => b.addEventListener("click", () => row.scrollTo({ left: items[i].offsetLeft - items[0].offsetLeft, behavior: "smooth" })));
+      row.addEventListener("scroll", mark, { passive: true });
+      mark();
+    });
+  }
+</script>
+</body>
+</html>
